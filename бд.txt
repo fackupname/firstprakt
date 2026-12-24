@@ -1,0 +1,57 @@
+Table roles {
+  id integer [pk, increment]
+  name varchar [unique, not null]
+}
+
+Table users {
+  id integer [pk, increment]
+  full_name varchar [not null]
+  email varchar [unique, not null]
+  steam_trade_url varchar
+  password_hash varchar [not null]
+  role_id integer [ref: > roles.id, not null]
+}
+
+Table heroes {
+  id integer [pk, increment]
+  name varchar [unique, not null]
+  primary_attribute varchar [not null]
+}
+
+Table rarities {
+  id integer [pk, increment]
+  name varchar [unique, not null]
+  color_hex varchar
+}
+
+Table slots {
+  id integer [pk, increment]
+  name varchar [unique, not null]
+}
+
+Table items {
+  id integer [pk, increment]
+  name varchar [not null]
+  hero_id integer [ref: > heroes.id, not null]
+  rarity_id integer [ref: > rarities.id, not null]
+  slot_id integer [ref: > slots.id, not null]
+  price decimal(10,2) [not null]
+  stock_quantity integer [not null]
+}
+
+Table orders {
+  id integer [pk, increment]
+  user_id integer [ref: > users.id, not null]
+  order_date datetime [not null]
+  payment_method varchar [not null]
+  total_amount decimal(10,2) [not null]
+  status varchar [not null]
+}
+
+Table order_items {
+  id integer [pk, increment]
+  order_id integer [ref: > orders.id, not null]
+  item_id integer [ref: > items.id, not null]
+  quantity integer [not null]
+  price_at_purchase decimal(10,2) [not null]
+}
