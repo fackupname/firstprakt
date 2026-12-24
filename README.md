@@ -19,22 +19,3 @@
 | 101 | 2026-12-10 | Иван Иванов | ivan@mail.ru, steamcommunity.com | user | СБП | Dragonclaw Hook (Pudge, Immortal, Weapon); Manifold Paradox (Phantom Assassin, Arcana, Weapon) | 1; 1 | 47500.00 | Выдан |
 | 102 | 2026-12-11 | Анна Смирнова | anna@mail.ru, steamcommunity.com | user | Банковская карта | Demon Eater (Shadow Fiend, Arcana, Head) | 2 | 5600.00 | Оплачен |
 | 103 | 2026-12-12 | Иван Иванов | ivan@mail.ru, steamcommunity.com | user | СБП | Mace of Aeons (Faceless Void, Immortal, Weapon) | 1 | 19000.00 | Ожидает |
-
-
-Скриншоты работы системы
-
-1. База данных, ER-диаграмма и миграции
-(screenshots/1_bd.png)
-(screenshots/2_er.png)
-(screenshots/3_migration.png)
-
-2. Блок-схемы алгоритмов и тестирование
-(screenshots/4_hz.png)
-(screenshots/5_test.png)
-
-3. Обработка исключительных ситуаций и интерфейс
-(screenshots/6.1_error.png)
-(screenshots/6_appTest.png)
-
-5. Функционал пользователя
-(screenshots/7_userTest.png)
